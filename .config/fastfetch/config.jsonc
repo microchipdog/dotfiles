@@ -1,0 +1,29 @@
+{
+  "logo": {
+    "source": "Fedora",
+    "color": { "1": "#d8a657", "2": "#282828" },
+    "padding": { "right": 3 }
+  },
+  "display": {
+    "color": { "keys": "#89b482", "title": "#d8a657", "output": "#ebdbb2" },
+    "separator": "  "
+  },
+  "modules": [
+    "break",
+    "title",
+    "break",
+    { "type": "os",       "key": "╭ OS      ", "format": "{name} {version-id}" },
+    { "type": "kernel",   "key": "├ Kernel  ", "format": "{release}" },
+    { "type": "uptime",   "key": "├ Uptime  " },
+    { "type": "shell",    "key": "├ Shell   " },
+    { "type": "wm",       "key": "├ WM      ", "format": "{pretty-name} ({protocol-name})" },
+    { "type": "terminal", "key": "╰ Terminal" },
+    "break",
+    { "type": "cpu",      "key": "╭ CPU     ", "keyColor": "#e78a4e", "format": "{name}" },
+    { "type": "gpu",      "key": "├ GPU     ", "keyColor": "#e78a4e", "format": "{name}" },
+    { "type": "memory",   "key": "├ Memory  ", "keyColor": "#e78a4e", "format": "{used} / {total}" },
+    { "type": "disk",     "key": "╰ Disk    ", "keyColor": "#e78a4e", "folders": "/", "format": "{size-used} / {size-total}" },
+    "break",
+    { "type": "colors", "symbol": "block", "block": { "width": 3, "range": [0, 7] } }
+  ]
+}

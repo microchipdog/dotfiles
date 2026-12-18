@@ -1,0 +1,26 @@
+@-moz-document url("about:home"), url("about:newtab") {
+    :root, body {
+        color-scheme: dark;
+        --newtab-background-color: #1d2021 !important;
+        --newtab-background-color-secondary: #282828 !important;
+        --newtab-text-primary-color: #ebdbb2 !important;
+        --newtab-text-secondary-color: #bdae93 !important;
+        --newtab-primary-action-background: #d8a657 !important;
+        background-color: #1d2021 !important;
+        color: #ebdbb2 !important;
+        font-family: "IBM Plex Sans", sans-serif !important;
+    }
+
+    .logo-and-wordmark { display: none !important; }
+    .search-inner-wrapper { max-width: 580px !important; }
+    .search-inner-wrapper :is(input, button), .top-site-outer .tile {
+        border-radius: 3px !important;
+        background-color: #282828 !important;
+        color: #ebdbb2 !important;
+        box-shadow: none !important;
+    }
+    .top-site-outer .title {
+        font: 14px "Departure Mono", monospace !important;
+    }
+    :focus-visible { outline: 2px solid #d8a657 !important; }
+}

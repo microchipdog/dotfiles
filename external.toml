@@ -1,0 +1,21 @@
+[desktop]
+"Departure Mono" = "https://departuremono.com/"
+"Bibata-Modern-Classic" = "https://github.com/ful1e5/Bibata_Cursor"
+"Gruvbox-Yellow-Dark-Compact-Medium" = "https://github.com/Fausto-Korpsvart/Gruvbox-GTK-Theme"
+
+[tools]
+starship = "https://starship.rs/"
+yazi = "https://yazi-rs.github.io/"
+spring-tools = "https://github.com/luceat-lux-vestra/zed-spring-tools"
+
+[apps]
+zed = "https://zed.dev/"
+learnharness = "https://github.com/amosblomqvist/learnharness"
+obsidian = "https://obsidian.md/"
+serein = "https://github.com/ViceVerse-cz/Serein"
+telegram = "https://desktop.telegram.org/"
+
+[art]
+"level-zero.png" = "https://x.com/Hemuchang/status/1698490947699408952"
+"blue-hour.jpg" = "https://www.pixiv.net/en/artworks/133952042"
+01 = "https://github.com/AngelJumbo/gruvbox-wallpapers"

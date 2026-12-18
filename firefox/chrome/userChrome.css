@@ -1,0 +1,27 @@
+:root {
+    --tab-border-radius: 2px !important;
+    --toolbarbutton-border-radius: 2px !important;
+    --toolbar-bgcolor: #282828 !important;
+    --toolbar-color: #ebdbb2 !important;
+    --toolbar-field-background-color: #1d2021 !important;
+    --toolbar-field-color: #ebdbb2 !important;
+    --toolbar-field-focus-background-color: #282828 !important;
+    --toolbar-field-focus-color: #fbf1c7 !important;
+    --toolbar-field-focus-border-color: #d8a657 !important;
+    --tabpanel-background-color: #282828 !important;
+}
+
+#navigator-toolbox {
+    font-family: "IBM Plex Sans", sans-serif !important;
+    background: #1d2021 !important;
+    border-bottom: 1px solid #3c3836 !important;
+}
+
+#TabsToolbar { color: #bdae93 !important; }
+.tab-background[selected] {
+    background: #282828 !important;
+    box-shadow: inset 0 2px #d8a657 !important;
+}
+.tabbrowser-tab[selected] { color: #fbf1c7 !important; }
+#urlbar-background, #searchbar { border-radius: 2px !important; }
+#PersonalToolbar { background-color: #282828 !important; }

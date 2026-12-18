@@ -1,0 +1,7 @@
+@define-color theme_selected_bg_color {{colors.primary.default.hex}};
+@define-color theme_selected_fg_color #282828;
+
+selection, .view:selected, row:selected, scale highlight, progressbar progress {
+    background-color: @theme_selected_bg_color;
+    color: @theme_selected_fg_color;
+}

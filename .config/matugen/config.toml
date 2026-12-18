@@ -1,0 +1,29 @@
+[config]
+
+[templates.i3]
+input_path = "accent.Xresources"
+output_path = "~/.local/state/i3/accent.Xresources"
+
+[templates.rofi]
+input_path = "accent.rasi"
+output_path = "~/.config/rofi/accent.rasi"
+
+[templates.alacritty]
+input_path = "accent.toml"
+output_path = "~/.config/alacritty/themes/accent.toml"
+
+[templates.cava]
+input_path = "cava.conf"
+output_path = "~/.config/cava/config"
+
+[templates.dunst]
+input_path = "accent.conf"
+output_path = "~/.config/dunst/dunstrc.d/accent.conf"
+
+[templates.gtk3]
+input_path = "accent.css"
+output_path = "~/.config/gtk-3.0/gtk.css"
+
+[templates.gtk4]
+input_path = "accent.css"
+output_path = "~/.config/gtk-4.0/gtk.css"

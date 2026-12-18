@@ -1,0 +1,12 @@
+[
+  { "label": "Spring Boot: run", "command": "sh ~/.config/zed/maven spring-boot:run" },
+  { "label": "Spring Boot: dev", "command": "sh ~/.config/zed/maven spring-boot:run -Dspring-boot.run.profiles=dev" },
+  { "label": "Spring Boot: local", "command": "sh ~/.config/zed/maven spring-boot:run -Dspring-boot.run.profiles=local" },
+  { "label": "Maven: test", "command": "sh ~/.config/zed/maven test" },
+  { "label": "Maven: verify", "command": "sh ~/.config/zed/maven verify" },
+  { "label": "Maven: clean", "command": "sh ~/.config/zed/maven clean" },
+  { "label": "Maven: compile", "command": "sh ~/.config/zed/maven compile" },
+  { "label": "Maven: package", "command": "sh ~/.config/zed/maven package" },
+  { "label": "Maven: install", "command": "sh ~/.config/zed/maven install" },
+  { "label": "Maven: dependencies", "command": "sh ~/.config/zed/maven dependency:tree" }
+]

@@ -1,0 +1,7 @@
+[colors.cursor]
+cursor = "{{colors.primary.default.hex}}"
+text = "#282828"
+
+[colors.selection]
+background = "{{colors.primary.default.hex}}"
+text = "#282828"

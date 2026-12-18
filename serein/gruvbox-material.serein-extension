@@ -1,0 +1,67 @@
+{
+  "manifest": {
+    "api_version": 1,
+    "id": "gruvbox-material",
+    "name": "Gruvbox Material",
+    "version": "1.0.0",
+    "author": "okay",
+    "license": "MIT",
+    "source": "",
+    "kind": "theme"
+  },
+  "theme": {
+    "dark": {
+      "colors": {
+        "base": "#1d2021",
+        "sidebar": "#222526",
+        "chat": "#282828",
+        "raised": "#32302f",
+        "hover": "#3c3836",
+        "selected": "#504945",
+        "border": "#45403d",
+        "text_strong": "#fbf1c7",
+        "text": "#ebdbb2",
+        "muted": "#bdae93",
+        "accent": "#d8a657",
+        "accent_text": "#1d2021",
+        "link": "#89b482",
+        "positive": "#a9b665",
+        "warning": "#fabd2f",
+        "danger": "#ea6962",
+        "mention_bg": "#493b29",
+        "mention_text": "#ffda8a"
+      }
+    },
+    "light": {
+      "colors": {
+        "base": "#ebdbb2",
+        "sidebar": "#f2e5bc",
+        "chat": "#fbf1c7",
+        "raised": "#f9f5d7",
+        "hover": "#ebdbb2",
+        "selected": "#d5c4a1",
+        "border": "#bdae93",
+        "text_strong": "#1d2021",
+        "text": "#3c3836",
+        "muted": "#665c54",
+        "accent": "#874b12",
+        "accent_text": "#f9f5d7",
+        "link": "#28614f",
+        "positive": "#526204",
+        "warning": "#8f4800",
+        "danger": "#9d0006",
+        "mention_bg": "#f2d594",
+        "mention_text": "#663b0c"
+      }
+    },
+    "style": {
+      "transparency_blur": false,
+      "item_spacing": [8, 6],
+      "button_padding": [10, 5],
+      "control_height": 30,
+      "widget_radius": 2,
+      "window_radius": 0,
+      "menu_radius": 2
+    }
+  }
+}

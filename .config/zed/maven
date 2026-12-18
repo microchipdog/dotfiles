@@ -1,0 +1,11 @@
+#!/bin/sh
+set -eu
+cd "${ZED_WORKTREE_ROOT:-$PWD}"
+if [ ! -f pom.xml ]; then
+    echo "Open the Maven project root containing pom.xml in Zed." >&2
+    exit 1
+fi
+if [ -f ./mvnw ]; then
+    exec sh ./mvnw "$@"
+fi
+exec mvn "$@"

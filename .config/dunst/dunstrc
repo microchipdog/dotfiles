@@ -1,0 +1,35 @@
+[global]
+    font = Departure Mono 10
+    format = "%s\n%b"
+    icon_position = off
+    origin = bottom-right
+    offset = (10, 40)
+    width = 300
+    notification_limit = 3
+    gap_size = 6
+    frame_width = 1
+    frame_color = "#928374"
+    progress_bar_height = 4
+    progress_bar_frame_width = 0
+    highlight = "#d79921"
+
+[urgency_low]
+    background = "#282828"
+    foreground = "#d5c4a1"
+    timeout = 3
+
+[urgency_normal]
+    background = "#282828"
+    foreground = "#ebdbb2"
+    timeout = 5
+
+[urgency_critical]
+    background = "#282828"
+    foreground = "#ebdbb2"
+    frame_color = "#fb4934"
+    timeout = 0
+
+[osd]
+    appname = "i3-osd"
+    history_ignore = yes
+    format = "%s"

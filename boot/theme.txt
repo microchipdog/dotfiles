@@ -1,0 +1,23 @@
+title-text: ""
+desktop-color: "#1d2021"
+
++ boot_menu {
+    left = 10%
+    top = 32%
+    width = 80%
+    height = 50%
+    item_color = "#ebdbb2"
+    selected_item_color = "#fabd2f"
+    item_height = 30
+    item_spacing = 6
+    icon_width = 0
+    icon_height = 0
+}
+
++ label {
+    id = "__timeout__"
+    left = 10%
+    top = 85%
+    color = "#bdae93"
+    text = "Booting in %d s"
+}

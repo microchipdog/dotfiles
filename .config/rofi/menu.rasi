@@ -1,0 +1,35 @@
+* {
+    font: "Departure Mono 11";
+    background-color: transparent;
+    text-color: #ebdbb2;
+    spacing: 0;
+}
+
+window {
+    width: 540px;
+    background-color: #282828;
+    border: 1px;
+    border-color: #928374;
+    padding: 12px;
+}
+
+mainbox {
+    children: [ inputbar, listview ];
+    spacing: 8px;
+}
+
+inputbar {
+    children: [ prompt, entry ];
+    spacing: 12px;
+    padding: 6px 8px 10px;
+    border: 0 0 1px;
+    border-color: #504945;
+}
+
+prompt { text-color: #a89984; }
+listview { lines: 10; fixed-height: false; scrollbar: false; }
+element { padding: 6px 8px; }
+element selected { background-color: #3c3836; }
+element-text { text-color: inherit; }
+
+@import "accent.rasi"

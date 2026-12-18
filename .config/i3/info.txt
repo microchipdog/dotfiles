@@ -1,0 +1,4 @@
+[my_binds]
+mod = win
+alt+shift = switch language
+capslock = esc

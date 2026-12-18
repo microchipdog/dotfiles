@@ -1,0 +1,72 @@
+{
+  "session": {
+    "trust_all_worktrees": true
+  },
+  "vim_mode": false,
+  "agent_servers": {
+    "codex-acp": {
+      "type": "registry"
+    }
+  },
+  "base_keymap": "JetBrains",
+  "auto_install_extensions": {
+    "java": true,
+    "xml": true,
+    "sql": true,
+    "dockerfile": true,
+    "git-firefly": true,
+    "color-highlight": true,
+  },
+  "languages": {
+    "Java": {
+      "tab_size": 4,
+      "hard_tabs": false,
+      "auto_signature_help": true,
+      "inlay_hints": { "enabled": true },
+      "code_lens": "on",
+      "formatter": "language_server"
+    }
+  },
+  "lsp": {
+    "jdtls": {
+      "settings": {
+        "java_home": "/usr/lib/jvm/java-25-openjdk",
+        "check_updates": "once",
+        "min_memory": "256m",
+        "max_memory": "1536m",
+        "initialization_options": {
+          "settings": {
+            "java": {
+              "signatureHelp": { "enabled": true },
+              "inlayHints": { "parameterNames": { "enabled": "literals" } },
+              "configuration": { "updateBuildConfiguration": "automatic" },
+              "completion": {
+                "favoriteStaticMembers": [
+                  "org.junit.jupiter.api.Assertions.*",
+                  "org.assertj.core.api.Assertions.*",
+                  "org.mockito.Mockito.*"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "project_panel": {
+    "dock": "left"
+  },
+  "icon_theme": "Zed (Default)",
+  "ui_font_family": "IBM Plex Sans",
+  "ui_font_size": 15,
+  "buffer_font_family": "IBM Plex Mono",
+  "buffer_font_size": 15,
+  "buffer_line_height": "comfortable",
+  "terminal": {
+    "font_family": "IBM Plex Mono",
+    "font_size": 15
+  },
+  "minimap": { "show": "never" },
+  "scrollbar": { "show": "auto" },
+  "theme": "Gruvbox Dark"
+}

@@ -1,0 +1,13 @@
+[
+  {
+    "context": "Editor && mode == full && extension == java",
+    "bindings": {
+      "ctrl-b": "editor::GoToDefinition",
+      "ctrl-shift-i": "editor::GoToImplementation",
+      "ctrl-shift-l": "editor::Format",
+      "ctrl-alt-o": "editor::OrganizeImports",
+      "ctrl-.": "editor::ToggleCodeActions",
+      "shift-f10": ["task::Spawn", { "task_name": "Spring Boot: run" }]
+    }
+  }
+]
