@@ -63,3 +63,6 @@ xdg-desktop-portal
 xdg-desktop-portal-gtk
 gawk
 gh
+
+#requires RPM fusion
+libavcodec-freeworld
