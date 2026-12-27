@@ -63,6 +63,8 @@ xdg-desktop-portal
 xdg-desktop-portal-gtk
 gawk
 gh
+NetworkManager-wifi
+NetworkManager-tui
 
 #requires RPM fusion
 libavcodec-freeworld
